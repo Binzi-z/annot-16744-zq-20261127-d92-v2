@@ -1,0 +1,206 @@
+{
+  "depth": 256,
+  "proof_scaling": [
+    {
+      "queries": 1,
+      "present": 1,
+      "absent": 0,
+      "entries": 257,
+      "entries_per_query": 257.0,
+      "separate_proof_entries": 257,
+      "shared_saving_pct": 0.0,
+      "encoded_bytes": 22061,
+      "build_ms": 3.614,
+      "verify_ms": 2.745
+    },
+    {
+      "queries": 2,
+      "present": 1,
+      "absent": 1,
+      "entries": 271,
+      "entries_per_query": 135.5,
+      "separate_proof_entries": 272,
+      "shared_saving_pct": 0.4,
+      "encoded_bytes": 23018,
+      "build_ms": 2.011,
+      "verify_ms": 1.717
+    },
+    {
+      "queries": 4,
+      "present": 2,
+      "absent": 2,
+      "entries": 537,
+      "entries_per_query": 134.25,
+      "separate_proof_entries": 545,
+      "shared_saving_pct": 1.5,
+      "encoded_bytes": 45630,
+      "build_ms": 3.964,
+      "verify_ms": 3.132
+    },
+    {
+      "queries": 8,
+      "present": 4,
+      "absent": 4,
+      "entries": 1065,
+      "entries_per_query": 133.12,
+      "separate_proof_entries": 1084,
+      "shared_saving_pct": 1.8,
+      "encoded_bytes": 90471,
+      "build_ms": 13.878,
+      "verify_ms": 7.828
+    },
+    {
+      "queries": 16,
+      "present": 8,
+      "absent": 8,
+      "entries": 2101,
+      "entries_per_query": 131.31,
+      "separate_proof_entries": 2158,
+      "shared_saving_pct": 2.6,
+      "encoded_bytes": 178873,
+      "build_ms": 17.936,
+      "verify_ms": 12.64
+    },
+    {
+      "queries": 32,
+      "present": 16,
+      "absent": 16,
+      "entries": 4160,
+      "entries_per_query": 130.0,
+      "separate_proof_entries": 4313,
+      "shared_saving_pct": 3.5,
+      "encoded_bytes": 354848,
+      "build_ms": 39.943,
+      "verify_ms": 30.341
+    },
+    {
+      "queries": 64,
+      "present": 32,
+      "absent": 32,
+      "entries": 8261,
+      "entries_per_query": 129.08,
+      "separate_proof_entries": 8645,
+      "shared_saving_pct": 4.4,
+      "encoded_bytes": 705163,
+      "build_ms": 73.037,
+      "verify_ms": 59.935
+    }
+  ],
+  "update_cost": [
+    {
+      "live_keys": 100,
+      "insert_accesses": 7,
+      "insert_created": 257,
+      "overwrite_accesses": 257,
+      "overwrite_created": 257,
+      "delete_accesses": 257,
+      "delete_created": 2,
+      "bound_d_plus_1": 257,
+      "full_tree_nodes_infeasible": 231584178474632390847141970017375815706539969331281128078915168015826259279871
+    },
+    {
+      "live_keys": 1000,
+      "insert_accesses": 11,
+      "insert_created": 257,
+      "overwrite_accesses": 257,
+      "overwrite_created": 257,
+      "delete_accesses": 257,
+      "delete_created": 4,
+      "bound_d_plus_1": 257,
+      "full_tree_nodes_infeasible": 231584178474632390847141970017375815706539969331281128078915168015826259279871
+    },
+    {
+      "live_keys": 5000,
+      "insert_accesses": 15,
+      "insert_created": 257,
+      "overwrite_accesses": 257,
+      "overwrite_created": 257,
+      "delete_accesses": 257,
+      "delete_created": 2,
+      "bound_d_plus_1": 257,
+      "full_tree_nodes_infeasible": 231584178474632390847141970017375815706539969331281128078915168015826259279871
+    },
+    {
+      "live_keys": 20000,
+      "insert_accesses": 15,
+      "insert_created": 257,
+      "overwrite_accesses": 257,
+      "overwrite_created": 257,
+      "delete_accesses": 257,
+      "delete_created": 1,
+      "bound_d_plus_1": 257,
+      "full_tree_nodes_infeasible": 231584178474632390847141970017375815706539969331281128078915168015826259279871
+    }
+  ],
+  "snapshot_memory": [
+    {
+      "generations": 100,
+      "materialized_records": 25700,
+      "reachable_from_latest_root": 25066,
+      "store_bytes_est": 6506321,
+      "roots_bytes_est": 7437,
+      "events_bytes_est": 32079,
+      "naive_snapshot_upper_bytes": 160422400,
+      "sharing_factor_vs_naive": 24.7
+    },
+    {
+      "generations": 500,
+      "materialized_records": 128500,
+      "reachable_from_latest_root": 124029,
+      "store_bytes_est": 31153281,
+      "roots_bytes_est": 36637,
+      "events_bytes_est": 159279,
+      "naive_snapshot_upper_bytes": 3968928000,
+      "sharing_factor_vs_naive": 127.4
+    },
+    {
+      "generations": 1000,
+      "materialized_records": 257000,
+      "reachable_from_latest_root": 247157,
+      "store_bytes_est": 62289669,
+      "roots_bytes_est": 73137,
+      "events_bytes_est": 318279,
+      "naive_snapshot_upper_bytes": 15818048000,
+      "sharing_factor_vs_naive": 253.9
+    },
+    {
+      "generations": 2000,
+      "materialized_records": 514000,
+      "reachable_from_latest_root": 492354,
+      "store_bytes_est": 124562421,
+      "roots_bytes_est": 146137,
+      "events_bytes_est": 636279,
+      "naive_snapshot_upper_bytes": 63021312000,
+      "sharing_factor_vs_naive": 505.9
+    },
+    {
+      "generations": 5000,
+      "materialized_records": 1285000,
+      "reachable_from_latest_root": 1224065,
+      "store_bytes_est": 300894949,
+      "roots_bytes_est": 365137,
+      "events_bytes_est": 1590279,
+      "naive_snapshot_upper_bytes": 391700800000,
+      "sharing_factor_vs_naive": 1301.8
+    }
+  ],
+  "small_depth_reference": {
+    "depth": 12,
+    "full_tree_nodes": 8191,
+    "leaf_slots": 4096,
+    "live_keys": 64,
+    "materialized_records": 832,
+    "materialized_pct": 10.16
+  },
+  "common_prefix_batch": {
+    "depth": 64,
+    "forced_shared_prefix_bits": 8,
+    "observed_min_common_prefix_bits": 8,
+    "batch_size": 8,
+    "merged_entries": 429,
+    "separate_proof_entries": 520,
+    "shared_saving_pct": 17.5,
+    "entries_per_query": 53.62,
+    "separate_entries_per_query": 65.0
+  }
+}
